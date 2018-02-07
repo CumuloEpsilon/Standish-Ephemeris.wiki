@@ -4,11 +4,17 @@
 
 x' = a (cos(E) - e)  ; y' = a sqrt(1-e^2) sin(E) ; z' = 0
 
-2.  Standish does not provide orbital velocities. Let mu be the universal gravitational parameter for the Sun, to fair approximation  4 pi^2 au^3/yr^2, but accurately 39.47692641 au^3/yr^2. Further define the orbital velocity v0,
+2.  Standish does not provide orbital velocities. Let mu be the universal gravitational parameter for the Sun, to fair approximation  4 pi^2^ au^3^ / yr^2^ , but accurately 39.47692641 au^3^/yr^2^. Further define the velocity parameter v0,
 
- v0 = sqrt(mu/a) / (1 - e cos(E).  (multiply by s_KPS = 4.74047046 to convert from au/yr to kps)
+v0 = sqrt(mu/a) / (1 - e cos(E).  _(this is NOT the orbital velocity)_
 
+Then, 
 
+vx' = -v0 sin(E)   ; vy' = v0 sqrt(1-e^2) cos(E) ; vz' = 0
+
+_[Note the squared orbital velocity v^2^ = (mu/a) (1 + e cos(E))/(1 - e cos(E))
+and also, from vis-viva, v^2 = (mu/a) (2 a - r)/ r  
+where r = a (1 - e cos(E)) ]_
 
 
 
