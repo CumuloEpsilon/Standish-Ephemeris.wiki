@@ -9,6 +9,6 @@ Kepler's equation is : M = E - e sin(E) . Given M and e, solve for E.
 
    DM = M - (En - e sin(En))  ;  DE = DM/(1 - e cos(E)) ; En+1 = En + DE
 
-(Note: Substitution of the resulting eccentric anomaly E should demonstrate that E is a solution (within the tolerance 10^-6 deg ) to Kepler's equation for the given Mean Anomaly and eccentricity. )
+(Note: Substitution of the resulting eccentric anomaly E into Kepler's equation should demonstrate that E is a solution (within the tolerance 10^-6 deg )for the given Mean Anomaly and eccentricity. )
 
 ( Next: Orbital Plane Coordinates )
