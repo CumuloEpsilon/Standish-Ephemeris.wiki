@@ -4,6 +4,6 @@ Standish Approximation
 
 In order to formulate a simple but accurate model Standish began with a fixed Keplerian model , and expanded it to first order in time.  Standish added several perturbation terms for the outer planets in order to accommodate a long time period of 6000 years. The results so modeled were (we may safely presume)  fitted to a high accuracy DE ephemeris to obtain best fit parameters. The results were sufficiently accurate that Standish placed his imprimatur on the result and published. We thank the good Doctor for his gift.
 
-US Copyright law does not permit us, without legal jeopardy, to simply include a copy of Standish's memo on this subject. Copyright law does permit us, with due care,  to describe the contents of that memo, which we do in the next page.  Dr. Standish is more eloquent, we confess, so please do read his paper if you can get it. See http://ssd.jpl.nasa.gov/txt/aprx_pos_planets.pdf . Meanwhile,
+US Copyright law does not permit us, without legal jeopardy, to simply include a copy of Standish's memo on this subject. Copyright law does permit us, with due care,  to describe the contents of that memo, which we do in the next page.  Dr. Standish is clear and concise, so please do read his paper if you can get it. See http://ssd.jpl.nasa.gov/txt/aprx_pos_planets.pdf . Meanwhile,
 
-Next: Standish Equations
+( Next: Standish Equations )
