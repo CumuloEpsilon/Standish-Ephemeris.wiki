@@ -6,4 +6,4 @@ In order to formulate a simple but accurate model Standish began with a fixed Ke
 
 US Copyright law does not permit us, without legal jeopardy, to simply include a copy of Standish's memo on this subject. Copyright law does permit us, with due care,  to describe the contents of that memo, which we do in the next page.  Dr. Standish is clear and concise, so please do read his paper if you can get it. See http://ssd.jpl.nasa.gov/txt/aprx_pos_planets.pdf . Meanwhile,
 
-( Next: Standish Equations )
+( Next: Orbital Elements )
