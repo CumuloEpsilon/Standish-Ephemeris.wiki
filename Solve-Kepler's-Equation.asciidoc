@@ -1,10 +1,10 @@
-Previous
+(Previous: Standish Equations)
 
 Kepler's equation concerns the relationship between time as represented by the Mean Anomaly M, and a position angle represented by the Eccentric Anomaly E. The equation is not capable of analytical solution (it is transcendental) but must be solved by numerical means.  Because of its importance there is a considerable literature on methods of solution. Standish suggests a 400 year old method by Newton as appropriate in this circumstance.  Refer to the subject literature for other methods.
 
 Kepler's equation is : M = E - e sin(E) . Given M and e, solve for E.
 
-1. The mean anomaly M is given by M = L - w + p . (see 
+1. The mean anomaly M is given by M = L - w + p . (see Standish Equations)
 2. Starting from E0 = M + e sin(M), iterate the following three equations until abs(DE)<= 0.000001,
 
    DM = M - (En - e sin(En))  ;  DE = DM/(1 - e cos(E)) ; En+1 = En + DE
