@@ -4,6 +4,6 @@ Keplerian orbits (Johannes Kepler 1571 – 1630 AD ) are elliptical orbits which
 
 Keplerian orbits are modernly described in three dimensions by six numbers called orbital elements, which are constants. The orbits so described are planar elipses, fixed in space, and forever unchanging. 
 
-However, as there are more than two objects in our universe and by consequence real planetary orbits are perturbed from otherwise perfect and unchanging ellipses by actions of these other bodies. For our solar system planets these perturbing effects are relatively small, but these add up over time and slightly change the orbits. For the planets these orbital changes can be reflected by slight changes in the orbital elements over time. 
+However, there are more than two objects in our universe and by consequence the real planetary orbits are perturbed from otherwise perfect and unchanging ellipses by actions of these other bodies. For our solar system planets these perturbing effects are relatively small, but these add up over time and slightly change the orbits. For the planets these orbital changes can be reflected by slight changes in the orbital elements over time. 
 
 See Next: Standish Approximation
