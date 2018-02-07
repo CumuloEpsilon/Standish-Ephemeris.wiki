@@ -2,7 +2,9 @@ Welcome to the Standish-Ephemeris wiki!
 
 Abstract
 
-The FORTRAN program module Standish_module.f90 provides programming code for computing the approximate value of Keplerian orbital elements and approximate orbital state vectors for the major planets of our Solar System over the time period 3000BC - 3000 AD. The program implements the approximation method and data of E. M. Standish as described here: NASA/JPL ( https://ssd.jpl.nasa.gov/?planet_pos ).
+The FORTRAN program module Standish_module.f90 provides programming code for computing the approximate value of Keplerian orbital elements and approximate orbital state vectors for the major planets of our Solar System over the time period 3000BC - 3000 AD. The program implements the approximation method and data of E. M. Standish as described here:
+
+"NASA/JPL": https://ssd.jpl.nasa.gov/?planet_pos   
 
 This Wiki contains information about the module and ways to use it. The code is available as open source under a BSD license. Please enjoy.
 
