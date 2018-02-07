@@ -1,6 +1,6 @@
 Keplerian Orbits 
 
-Keplerian orbits (Johannes Kepler 1571 – 1630 AD ) are elliptical orbits which are the ballistic trajectories of a body subject to the gravitational field of a second body. These orbits are exact solutions to the Newton's law of gravitation for two bodies, as well-stated by Kepler's first law of planetary motion: "The orbits of planets are ellipses with the Sun at one focus."  
+Keplerian orbits (Johannes Kepler 1571 – 1630 AD ) are elliptical orbits which are the ballistic trajectories of a body subject to the gravitational field of a second body. These orbits are exact solutions to Newton's law of gravitation for two bodies, as is also well-stated by Kepler's first law of planetary motion: "The orbits of planets are ellipses with the Sun at one focus."  
 
 Keplerian orbits are modernly described in three dimensions by six numbers called orbital elements, which are constants. The orbits so described are planar elipses, fixed in space, and forever unchanging. 
 
