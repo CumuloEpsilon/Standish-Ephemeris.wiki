@@ -1,0 +1,16 @@
+( Previous: Ecliptic Plane Coordinates )
+Equatorial Coordinates.  Convert from the ecliptic plane (ec) to the ICRF equatorial frame (eq) using the J2000 obliquity OBL= 23.43928 degrees. 
+  
+   Let COBL = cos(OBL) and SOBL = sin(OBL)
+   Then,
+         xeq  =  xec
+         yeq  =    COBL yec -  SOBL zec 
+         zeq  =    SOBL yec + COBL zec
+         vxeq = vxec
+         vyeq =   COBL vyec -  SOBL vzec
+         vyeq =   SOBL vyec +  COBL vzec
+
+
+
+
+( Next : Abstract )
