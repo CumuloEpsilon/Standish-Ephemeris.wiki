@@ -10,11 +10,10 @@ Standish assigns the following Keplerian elements
  w = longitude of perihelion,
  O = longitude of ascending mode
 
+Calculate orbital elements for a specified Julian Date
+
 1. Let J2000 = 2451545.0 be the epoch of noon 1 Jan 2000. Also let T = (Julian - 2451545.0)/36525 be the time elapsed since epoch J2000 in Julian centuries. Each element "x" is calculated for a given time T using x(T) = x0 + xdot*T, where Standish provides x0 and xdot for each element.
 
 2. If Standish's table 2 is used (3000BC-3000AD) a perturbation term is calculated only for each planet Jupiter through Pluto using provided constants  b, c, s, and f , as : p = b*T^2 + c*cos(fT) + s*sin(fT)  , otherwise  p=0.
-
-3. The mean anomaly M is given by M = L - w + p .
-
 
 ( Next: Solve Kepler's Equation )
