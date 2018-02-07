@@ -5,7 +5,7 @@ Equatorial Coordinates.  Convert from the ecliptic plane (ec) to the ICRF equato
    Then,
          xeq  =  xec
          yeq  =    COBL yec -  SOBL zec 
-         zeq  =    SOBL yec + COBL zec
+         zeq  =    SOBL yec +  COBL zec
          vxeq = vxec
          vyeq =   COBL vyec -  SOBL vzec
          vyeq =   SOBL vyec +  COBL vzec
