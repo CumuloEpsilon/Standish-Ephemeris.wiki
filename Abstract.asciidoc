@@ -9,3 +9,4 @@ The FORTRAN program module Standish_module.f90 provides programming code for com
 This Wiki contains information about the module and ways to use it. The code is available as open source under a BSD license. Please enjoy.
 
 
+( Next: Standish, E. Myles )
