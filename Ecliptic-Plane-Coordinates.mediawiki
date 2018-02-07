@@ -2,7 +2,8 @@
 
 The ecliptic plane coordinates are referenced to the J2000 plane of the Earth's orbit, the ecliptic, with the x-axis direction aligned toward a point in the sky called the "First Point of Aries".
 
-To convert from the orbital plane (prime) to the ecliptic plane (unprime) use the orbital elements I, O and the derived argument of the perihelion W = w - O. 
+To convert from the orbital plane (prime) to the ecliptic plane (unprime) use the orbital elements I, O and the derived argument of the perihelion W = w - O.
+ 
 bc.
   Let    s1 = Sin (W) ;  s2 = Sin (I) ; s3 = Sin (O)
          c1 = Cos (W) ;  c2 = Cos (I) ; c3 = Cos (O)
