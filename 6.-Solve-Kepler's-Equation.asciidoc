@@ -5,10 +5,10 @@ Kepler's equation concerns the relationship between time as represented by the M
 Kepler's equation is : M = E - e sin(E) . Given M and e, solve for E.
 
 1. The mean anomaly M is given by M = L - w + p , and e is the eccentricity. (see Orbital Elements)
-2. Starting from E0 = M + e sin(M), iterate the following three equations until abs(DE)<= 0.000001,
+2. Starting from E~0~ = M + e sin(M), iterate the following three equations until abs(DE)<= 0.00000001,
 
-   DM = M - (En - e sin(En))  ;  DE = DM/(1 - e cos(E)) ; En+1 = En + DE
+DM = M - (E~n~ - e sin(E~n~))  ;  DE = DM/(1 - e cos(E~n~)) ; E~n+1~ = E~n~ + DE
 
-(Note: Substitution of the resulting eccentric anomaly E into Kepler's equation should demonstrate that E is a solution (within the tolerance 10^-6 deg )for the given Mean Anomaly and eccentricity. )
+(Note: Substitution of the resulting eccentric anomaly E~n+1~ into Kepler's equation should demonstrate that E~n+1~ is a solution within the tolerance 10^-8^ rad (10^-6^ deg )for the given Mean Anomaly and eccentricity. )
 
 ( Next: Orbital Plane Coordinates )
